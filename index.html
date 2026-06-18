@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sai Sakthi R K | Full-Stack Developer & AI Enthusiast</title>
+    <meta name="description" content="Portfolio of Sai Sakthi R K - B.Sc. Computer Technology student specializing in Full-Stack Development and AI integration. Discover projects, technical skills, and experience.">
+    <meta name="keywords" content="Sai Sakthi, Full Stack Developer, Python, Web Development, AI Integration, Portfolio, Scan Wear">
+    <meta name="author" content="Sai Sakthi R K">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Sai Sakthi R K | Full-Stack Developer">
+    <meta property="og:description" content="Portfolio of Sai Sakthi R K - B.Sc. Computer Technology student specializing in Full-Stack Development and AI integration.">
+    <meta property="og:image" content="">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Background Ambient Grid and Glow Effects -->
+    <div class="ambient-background">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+        <div class="glow-orb orb-3"></div>
+        <div class="grid-overlay"></div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="header">
+        <div class="nav-container">
+            <a href="#home" class="logo" id="nav-logo">
+                <span class="logo-bracket">&lt;</span>SS<span class="logo-bracket">/&gt;</span>
+            </a>
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#timeline" class="nav-link">Timeline</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle light/dark theme">
+                    <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+                <button class="mobile-menu-toggle" id="mobile-toggle" aria-label="Toggle mobile navigation menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="hero-tagline scroll-reveal">
+                        <span class="badge-pulse"></span>
+                        <span>Available for Opportunities</span>
+                    </div>
+                    <h1 class="hero-title scroll-reveal">
+                        Hi, I'm <span class="gradient-text">Sai Sakthi</span>
+                    </h1>
+                    <h2 class="hero-subtitle scroll-reveal">
+                        I build <span id="typed-text" class="typed-text"></span><span class="cursor">|</span>
+                    </h2>
+                    <p class="hero-description scroll-reveal">
+                        A passionate and detail-oriented computer technology student specializing in Full-Stack Development. I bridge the gap between robust backend logic and elegant frontends, integrating AI solutions to create next-generation digital experiences.
+                    </p>
+                    <div class="hero-cta scroll-reveal">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>Explore Projects</span>
+                            <svg class="btn-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <span>Get in Touch</span>
+                        </a>
+                    </div>
+                    
+                    <div class="social-links scroll-reveal">
+                        <a href="mailto:saisakthi1av@gmail.com" class="social-link-item" aria-label="Email Address" title="saisakthi1av@gmail.com">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                        </a>
+                        <a href="https://linkedin.com/in/sai-sakthi-offl" target="_blank" rel="noopener noreferrer" class="social-link-item" aria-label="LinkedIn Profile" title="linkedin.com/in/sai-sakthi-offl">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                                <rect x="2" y="9" width="4" height="12"></rect>
+                                <circle cx="4" cy="4" r="2"></circle>
+                            </svg>
+                        </a>
+                        <a href="https://github.com/saisakthiRK" target="_blank" rel="noopener noreferrer" class="social-link-item" aria-label="GitHub Profile" title="github.com/saisakthiRK">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                            </svg>
+                        </a>
+                        <a href="tel:7010945976" class="social-link-item" aria-label="Phone Number" title="+91 7010945976">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="hero-visual scroll-reveal">
+                    <div class="visual-card-wrapper">
+                        <!-- Custom high-fidelity developer terminal mockup -->
+                        <div class="developer-terminal">
+                            <div class="terminal-header">
+                                <div class="terminal-dots">
+                                    <span class="dot close"></span>
+                                    <span class="dot minimize"></span>
+                                    <span class="dot maximize"></span>
+                                </div>
+                                <div class="terminal-title">developer.js</div>
+                            </div>
+                            <div class="terminal-body">
+                                <pre><code><span class="code-keyword">const</span> developer = {
+  name: <span class="code-string">"Sai Sakthi R K"</span>,
+  role: <span class="code-string">"Full-Stack Developer"</span>,
+  specialization: <span class="code-string">"Computer Technology"</span>,
+  cgpa: <span class="code-number">7.6</span>,
+  skills: [
+    <span class="code-string">"Python"</span>, <span class="code-string">"SQL"</span>, <span class="code-string">"HTML/CSS/JS"</span>,
+    <span class="code-string">"AI Apps integration"</span>
+  ],
+  passion: <span class="code-string">"Solving complex problems"</span>
+};
+
+<span class="code-comment">// Let's build something awesome!</span>
+developer.initializeCareer();</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="scroll-indicator">
+                <a href="#about" aria-label="Scroll to about section">
+                    <span class="mouse">
+                        <span class="wheel"></span>
+                    </span>
+                    <span class="arrow-down"></span>
+                </a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <h2 class="section-title">About Me</h2>
+                    <div class="section-divider"></div>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-card glass scroll-reveal">
+                        <div class="card-icon-header">
+                            <div class="icon-circle">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+                                </svg>
+                            </div>
+                            <h3>Career Objective</h3>
+                        </div>
+                        <p class="objective-text">
+                            Passionate and detail-oriented computer technology student with a strong specialization in Full-Stack Development. Eager to leverage foundational skills in Python, SQL, web development, and AI integration to contribute to a dynamic IT team. Committed to developing innovative web applications, solving complex problems, and accelerating organizational success.
+                        </p>
+                    </div>
+
+                    <div class="about-stats scroll-reveal">
+                        <div class="stat-card glass">
+                            <div class="stat-num">7.6</div>
+                            <div class="stat-label">Current CGPA</div>
+                        </div>
+                        <div class="stat-card glass">
+                            <div class="stat-num">2027</div>
+                            <div class="stat-label">Expected Graduation</div>
+                        </div>
+                        <div class="stat-card glass">
+                            <div class="stat-num">2+</div>
+                            <div class="stat-label">Core Languages</div>
+                        </div>
+                        <div class="stat-card glass">
+                            <div class="stat-num">100%</div>
+                            <div class="stat-label">Problem Solver</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Skills Section -->
+        <section id="skills" class="skills-section section-padding">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <h2 class="section-title">Technical Expertise</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Programming Languages -->
+                    <div class="skills-category-card glass scroll-reveal">
+                        <div class="category-header">
+                            <svg class="category-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="16 18 22 12 16 6"></polyline>
+                                <polyline points="8 6 2 12 8 18"></polyline>
+                            </svg>
+                            <h3>Programming Languages</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Python</span>
+                                    <span class="skill-level">Intermediate</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill fill-python" style="width: 80%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">C</span>
+                                    <span class="skill-level">Intermediate</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill fill-c" style="width: 70%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">SQL</span>
+                                    <span class="skill-level">Proficient</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill fill-sql" style="width: 85%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Web Technologies -->
+                    <div class="skills-category-card glass scroll-reveal">
+                        <div class="category-header">
+                            <svg class="category-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                                <line x1="8" y1="21" x2="16" y2="21"></line>
+                                <line x1="12" y1="17" x2="12" y2="21"></line>
+                            </svg>
+                            <h3>Web Technologies</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">HTML5 / CSS3</span>
+                                    <span class="skill-level">Advanced</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill fill-htmlcss" style="width: 90%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">JavaScript</span>
+                                    <span class="skill-level">Intermediate</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill fill-js" style="width: 75%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Full-Stack Methodologies</span>
+                                    <span class="skill-level">Intermediate</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill fill-fullstack" style="width: 80%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tools & Platforms -->
+                    <div class="skills-category-card glass scroll-reveal">
+                        <div class="category-header">
+                            <svg class="category-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+                            </svg>
+                            <h3>Tools & Platforms</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">VS Code / GitHub</span>
+                                    <span class="skill-level">Advanced</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill fill-tools" style="width: 90%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Linux System Administration</span>
+                                    <span class="skill-level">Intermediate</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill fill-linux" style="width: 70%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Windows Ecosystem</span>
+                                    <span class="skill-level">Advanced</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill fill-windows" style="width: 85%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Core Competencies -->
+                    <div class="skills-category-card glass scroll-reveal">
+                        <div class="category-header">
+                            <svg class="category-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="9" cy="7" r="4"></circle>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                            </svg>
+                            <h3>Core Competencies</h3>
+                        </div>
+                        <div class="competencies-grid">
+                            <span class="competency-badge">Problem-Solving</span>
+                            <span class="competency-badge">Team Collaboration</span>
+                            <span class="competency-badge">Decision-Making</span>
+                            <span class="competency-badge">Public Speaking</span>
+                            <span class="competency-badge">Rapid Prototyping</span>
+                            <span class="competency-badge">UX Design Sensibility</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section section-padding">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <h2 class="section-title">Featured Work</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="project-spotlight scroll-reveal">
+                    <!-- Premium Glassmorphism Spotlight Card -->
+                    <div class="project-tilt-card glass" id="project-card">
+                        <div class="project-meta-top">
+                            <span class="project-label">Spotlight Project</span>
+                            <span class="project-tech">Full-Stack Development</span>
+                        </div>
+                        
+                        <div class="project-body-grid">
+                            <div class="project-info-panel">
+                                <h3 class="project-title">Scan Wear</h3>
+                                <h4 class="project-subtitle">Smart QR-Based Clothing Shopping System</h4>
+                                <p class="project-desc">
+                                    Designed and engineered a QR code-based retail system that provides instant access to product details, real-time availability, and store location mapping.
+                                </p>
+                                
+                                <ul class="project-features-list">
+                                    <li>
+                                        <svg class="check-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <polyline points="20 6 9 17 4 12"></polyline>
+                                        </svg>
+                                        <span><strong>Virtual Try-On:</strong> Interactive visualization of outfits via mobile cameras.</span>
+                                    </li>
+                                    <li>
+                                        <svg class="check-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <polyline points="20 6 9 17 4 12"></polyline>
+                                        </svg>
+                                        <span><strong>Instant Product Discovery:</strong> Direct QR scanning for price, size, and store stock lookup.</span>
+                                    </li>
+                                    <li>
+                                        <svg class="check-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <polyline points="20 6 9 17 4 12"></polyline>
+                                        </svg>
+                                        <span><strong>Retail UX Streamlining:</strong> Seamless transition from physical store browsing to online checkout.</span>
+                                    </li>
+                                </ul>
+
+                                <div class="project-tags">
+                                    <span class="tag">Python</span>
+                                    <span class="tag">SQL</span>
+                                    <span class="tag">HTML/CSS</span>
+                                    <span class="tag">JavaScript</span>
+                                    <span class="tag">QR Engine</span>
+                                    <span class="tag">AR Web</span>
+                                </div>
+                            </div>
+                            
+                            <div class="project-visual-panel">
+                                <!-- Interactive UI representation of Scan Wear -->
+                                <div class="scanwear-mockup">
+                                    <div class="mockup-screen">
+                                        <div class="mockup-status-bar">
+                                            <span>9:41</span>
+                                            <div class="status-icons">
+                                                <span>⚡ 100%</span>
+                                            </div>
+                                        </div>
+                                        <div class="mockup-app-body">
+                                            <div class="mockup-header">Scan Wear App</div>
+                                            <div class="mockup-qr-scan-area">
+                                                <div class="scanner-bracket top-left"></div>
+                                                <div class="scanner-bracket top-right"></div>
+                                                <div class="scanner-bracket bottom-left"></div>
+                                                <div class="scanner-bracket bottom-right"></div>
+                                                <div class="scanner-line"></div>
+                                                
+                                                <!-- SVG of a neat QR code representation -->
+                                                <svg class="qr-svg" viewBox="0 0 100 100" width="80" height="80">
+                                                    <path d="M0 0h30v30H0zm5 5h20v20H5zm5 5h10v10H10zM70 0h30v30H70zm5 5h20v20H75zm5 5h10v10H80zM0 70h30v30H0zm5 5h20v20H5zm5 5h10v10H10zM35 5h5v5h-5zm0 15h15v5H35zm10-10h10v5H45zm10 5h5v5h-5zm0-10h10v5H55zm5 15h10v5H60zm0 15h5v15h-5zm10-5h5v5h-5zm-5 10h10v5H65zm10-15h5v5h-5zm0 10h5v5h-5zm5-5h10v5H80zm5 10h10v5H85zm-45 5h5v10h-5zm10-5h5v5h-5zm-5 10h10v5H45zm15-5h5v5h-5zm0 10h10v5H60zm-25 5h15v5H35z" fill="currentColor"/>
+                                                </svg>
+                                            </div>
+                                            <div class="mockup-detection-bubble animate-bounce">
+                                                <span>QR Code Detected!</span>
+                                            </div>
+                                            <div class="mockup-item-details glass">
+                                                <div class="item-title">Casual Denim Jacket</div>
+                                                <div class="item-meta">Size: M | In Stock: Chennai Store</div>
+                                                <div class="item-btn-row">
+                                                    <button class="mockup-btn btn-tryon">AR Try-On</button>
+                                                    <button class="mockup-btn btn-buy">Buy Now</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Timeline Section -->
+        <section id="timeline" class="timeline-section section-padding">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <h2 class="section-title">Education & Experience</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="timeline-container">
+                    <div class="timeline-line"></div>
+                    
+                    <!-- Expected Graduation -->
+                    <div class="timeline-item left scroll-reveal">
+                        <div class="timeline-dot">
+                            <span class="dot-pulse"></span>
+                        </div>
+                        <div class="timeline-card glass">
+                            <span class="timeline-date">2024 - 2027</span>
+                            <span class="timeline-badge edu">Education</span>
+                            <h3>B.Sc. in Computer Technology</h3>
+                            <h4>Rathinam Deemed to be University</h4>
+                            <p class="timeline-details">Specialization in Full-Stack Development. Mastering end-to-end design, database administration, and application architecture.</p>
+                            <div class="timeline-highlights">
+                                <span class="highlight-item">CGPA: 7.6 / 10</span>
+                                <span class="highlight-item">Full-Stack Specialization</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Sumathi Industries Internship -->
+                    <div class="timeline-item right scroll-reveal">
+                        <div class="timeline-dot">
+                            <span class="dot-pulse"></span>
+                        </div>
+                        <div class="timeline-card glass">
+                            <span class="timeline-date">2024</span>
+                            <span class="timeline-badge exp">Experience</span>
+                            <h3>In-Plant Training</h3>
+                            <h4>Sumathi Industries</h4>
+                            <p class="timeline-details">Gained practical insights into manufacturing environments, analyzing workflow optimization strategies and industrial machine operations.</p>
+                            <div class="timeline-highlights">
+                                <span class="highlight-item">Workflow Optimization</span>
+                                <span class="highlight-item">Industrial Systems</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Higher Secondary School -->
+                    <div class="timeline-item left scroll-reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card glass">
+                            <span class="timeline-date">2024</span>
+                            <span class="timeline-badge edu">Education</span>
+                            <h3>Higher Secondary Certificate (HSC)</h3>
+                            <h4>Vels Vidhyalaya CBSE School</h4>
+                            <p class="timeline-details">Completed CBSE board curriculum with focus on science and informatics.</p>
+                            <div class="timeline-highlights">
+                                <span class="highlight-item">CBSE Board</span>
+                                <span class="highlight-item">Percentage: 69.3%</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Secondary School -->
+                    <div class="timeline-item right scroll-reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card glass">
+                            <span class="timeline-date">2022</span>
+                            <span class="timeline-badge edu">Education</span>
+                            <h3>Secondary School Leaving Certificate (SSLC)</h3>
+                            <h4>Vels Vidhyalaya CBSE School</h4>
+                            <p class="timeline-details">Laid structural foundations in mathematics, science, and computer literacy.</p>
+                            <div class="timeline-highlights">
+                                <span class="highlight-item">CBSE Board</span>
+                                <span class="highlight-item">Percentage: 71%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications & Additional Info -->
+        <section id="certifications" class="certifications-section section-padding">
+            <div class="container">
+                <div class="certifications-grid">
+                    <!-- Certifications Panel -->
+                    <div class="certifications-panel scroll-reveal">
+                        <div class="section-header align-left">
+                            <h2 class="section-title">Certifications</h2>
+                            <div class="section-divider"></div>
+                        </div>
+                        <div class="cert-cards-container">
+                            <div class="cert-card glass">
+                                <div class="cert-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path>
+                                    </svg>
+                                </div>
+                                <div class="cert-content">
+                                    <h3>Database Management Essentials</h3>
+                                    <p>Coursera | Foundational database modeling, query optimization, and architectural structuring.</p>
+                                </div>
+                            </div>
+                            <div class="cert-card glass">
+                                <div class="cert-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                                        <polyline points="2 17 12 22 22 17"></polyline>
+                                        <polyline points="2 12 12 17 22 12"></polyline>
+                                    </svg>
+                                </div>
+                                <div class="cert-content">
+                                    <h3>Build & Deploy AI Apps with Google AI Studio</h3>
+                                    <p>GUVI | Implementing LLM prompt engineering, Gemini APIs integration, and cloud deployment.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Additional Information Panel -->
+                    <div class="additional-info-panel scroll-reveal">
+                        <div class="section-header align-left">
+                            <h2 class="section-title">Additional Info</h2>
+                            <div class="section-divider"></div>
+                        </div>
+                        <div class="info-details-container glass">
+                            <!-- Languages -->
+                            <div class="info-block">
+                                <h3>Languages</h3>
+                                <div class="lang-row">
+                                    <div class="lang-item">
+                                        <span class="lang-name">English</span>
+                                        <span class="lang-badges">Read • Write • Speak</span>
+                                    </div>
+                                    <div class="lang-item">
+                                        <span class="lang-name">Tamil</span>
+                                        <span class="lang-badges">Read • Write • Speak</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="info-divider"></div>
+                            <!-- Interests -->
+                            <div class="info-block">
+                                <h3>Interests & Hobbies</h3>
+                                <div class="interests-grid">
+                                    <div class="interest-tag">
+                                        <svg class="interest-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <circle cx="12" cy="12" r="10"></circle>
+                                            <line x1="2" y1="12" x2="22" y2="12"></line>
+                                            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                                        </svg>
+                                        <span>Emerging Technologies</span>
+                                    </div>
+                                    <div class="interest-tag">
+                                        <svg class="interest-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                                            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                                        </svg>
+                                        <span>Self-Improvement Lit</span>
+                                    </div>
+                                    <div class="interest-tag">
+                                        <svg class="interest-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <circle cx="12" cy="12" r="10"></circle>
+                                            <path d="M8 12a4 4 0 1 0 8 0 4 4 0 1 0-8 0"></path>
+                                        </svg>
+                                        <span>Badminton</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <h2 class="section-title">Get In Touch</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Contact Cards -->
+                    <div class="contact-info-cards scroll-reveal">
+                        <a href="mailto:saisakthi1av@gmail.com" class="contact-detail-card glass">
+                            <div class="card-icon-box">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                    <polyline points="22,6 12,13 2,6"></polyline>
+                                </svg>
+                            </div>
+                            <div class="card-text">
+                                <h3>Email</h3>
+                                <p>saisakthi1av@gmail.com</p>
+                                <span class="card-link-action">Write message →</span>
+                            </div>
+                        </a>
+
+                        <a href="tel:7010945976" class="contact-detail-card glass">
+                            <div class="card-icon-box">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                </svg>
+                            </div>
+                            <div class="card-text">
+                                <h3>Phone</h3>
+                                <p>+91 7010945976</p>
+                                <span class="card-link-action">Call now →</span>
+                            </div>
+                        </a>
+
+                        <a href="https://linkedin.com/in/sai-sakthi-offl" target="_blank" rel="noopener noreferrer" class="contact-detail-card glass">
+                            <div class="card-icon-box">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                                    <rect x="2" y="9" width="4" height="12"></rect>
+                                    <circle cx="4" cy="4" r="2"></circle>
+                                </svg>
+                            </div>
+                            <div class="card-text">
+                                <h3>LinkedIn</h3>
+                                <p>linkedin.com/in/sai-sakthi-offl</p>
+                                <span class="card-link-action">Let's connect →</span>
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-container glass scroll-reveal">
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name">Your Name</label>
+                                    <input type="text" id="name" name="name" placeholder="John Doe" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Email Address</label>
+                                    <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <input type="text" id="subject" name="subject" placeholder="Project collaboration..." required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="5" placeholder="Hi Sai, I would like to discuss..." required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary form-submit-btn">
+                                <span>Send Message</span>
+                                <svg class="btn-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                                </svg>
+                            </button>
+                            
+                            <!-- Success State -->
+                            <div class="form-status-message success" id="form-success">
+                                <svg class="status-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="20 6 9 17 4 12"></polyline>
+                                </svg>
+                                <span>Thank you! Your message has been sent successfully.</span>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-info">
+                <a href="#home" class="logo">
+                    <span class="logo-bracket">&lt;</span>SS<span class="logo-bracket">/&gt;</span>
+                </a>
+                <p class="footer-copy">&copy; 2026 Sai Sakthi R K. All rights reserved.</p>
+            </div>
+            
+            <div class="footer-links">
+                <a href="https://github.com/saisakthiRK" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://linkedin.com/in/sai-sakthi-offl" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="mailto:saisakthi1av@gmail.com">Email</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="back-to-top" aria-label="Scroll to top">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="12" y1="19" x2="12" y2="5"></line>
+            <polyline points="5 12 12 5 19 12"></polyline>
+        </svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
